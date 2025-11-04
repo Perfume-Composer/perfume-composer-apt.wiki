@@ -51,7 +51,10 @@ sudo apt upgrade
     <li><a href="https://perfume-composer.github.io/perfume-composer-apt/">Official Repository</a></li>
     <li><a href="https://github.com/Perfume-Composer/perfume-composer-apt/issues">Bug Tracker</a></li>
     <li><a href="https://github.com/Perfume-Composer/perfume-composer-apt/wiki">Project Wiki</a></li>
-    <!-- <li><a href="https://perfume-composer.github.io/perfume-composer-apt/appstream/perfume-composer.xml.gz">AppStream Catalog</a></li> -->
+    <!-- <li><a href="https://perfume-composer.github.io/perfume-composer-apt/appstream/perfume-composer.xml.gz">AppStream Catalog</a></li>     -->
+    <li><a href="https://raw.githubusercontent.com/Perfume-Composer/perfume-composer-apt/main/appstream/perfume-composer.xml.gz">
+  AppStream Catalog
+</a></li>
   </ul>
 </section>
 
