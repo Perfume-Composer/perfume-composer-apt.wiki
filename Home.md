@@ -99,7 +99,7 @@ sudo apt upgrade
 <section class="card">
   <h2>📷 Screenshots</h2>
   <img src="https://perfume-composer.github.io/perfume-composer-apt/public/screenshots/professional-perfume-composer.png" 
-       alt="Main interface" style="width:100%;border-radius:10px;margin-bottom:10px;">
+       alt="Professional Perfume Composer" style="width:100%;border-radius:10px;margin-bottom:10px;">
   <img src="https://perfume-composer.github.io/perfume-composer-apt/public/screenshots/professional-perfume-composer-screenshot.png" 
        alt="Dark theme" style="width:100%;border-radius:10px;">
 </section>
